@@ -200,6 +200,9 @@ nav.main a:hover{background:var(--gold-soft);color:var(--ink)}
 .cover-community{background:linear-gradient(135deg,#0B2F66,#0FA8C7 135%)}
 .cover-news{background:linear-gradient(135deg,#071A3D,#B91C1C 140%)}
 .cover-edu{background:linear-gradient(135deg,#0B2F66,#128FC4 135%)}
+.cover-winter{background:linear-gradient(135deg,#075985,#38BDF8 135%)}
+.cover-fashion{background:linear-gradient(135deg,#581C87,#DB2777 135%)}
+.cover-test{background:linear-gradient(135deg,#334155,#0F766E 135%)}
 .tile-badge{position:absolute;top:14px;left:14px;background:var(--gold);color:#fff;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px;z-index:2}
 .tile-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
 .tile-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -870,7 +873,10 @@ var PROJECTS=[
  {id:"tamta",cat:"website",featured:true,badgeKey:"g1Badge",cover:"cover-community",coverSmall:"COMMUNITY APP",coverBig:"TAMTA GRAM",title:"Amader Digital Tamta Gram",bd:"৳49,900",usd:"$499",descKey:"g1Desc",url:"https://kamrul9km-jpg.github.io/tamta-gram/",catLabel:{en:"Website / App",bn:"ওয়েবসাইট / অ্যাপ"},delivery:{en:"14-21 Days",bn:"১৪–২১ দিন"},pkg:"custom"},
  {id:"ghorer",cat:"ecommerce",cover:"cover-shop",coverSmall:"ONLINE SUPER SHOP",coverBig:"GHORER DUARE",title:"Ghorer Duare Super Shop",bd:"৳29,900",usd:"$299",descKey:"g2Desc",url:"https://ghorerduaresupershop.blogspot.com/",catLabel:{en:"E-Commerce",bn:"ই-কমার্স"},delivery:{en:"10-14 Days",bn:"১০–১৪ দিন"},pkg:"popular"},
  {id:"clb",cat:"news",cover:"cover-news",coverSmall:"DIGITAL MEDIA",coverBig:"CLB NEWS",title:"CLB NEWS",bd:"৳24,900",usd:"$249",descKey:"g3Desc",url:"https://clb-news.netlify.app",catLabel:{en:"News Portal",bn:"নিউজ পোর্টাল"},delivery:{en:"7-10 Days",bn:"৭–১০ দিন"},pkg:"popular"},
- {id:"studio",cat:"website",badgeKey:"g4Badge",cover:"cover-edu",coverSmall:"BUSINESS WEBSITE",coverBig:"MAHMUD DIGITAL STUDIO",title:"Mahmud Digital Studio",bd:"৳14,900",usd:"$149",descKey:"g4Desc",url:"https://mahmud-digital-studio.blogspot.com/",catLabel:{en:"Business Website",bn:"বিজনেস ওয়েবসাইট"},delivery:{en:"5-7 Days",bn:"৫–৭ দিন"},pkg:"starter"}
+ {id:"studio",cat:"website",badgeKey:"g4Badge",cover:"cover-edu",coverSmall:"BUSINESS WEBSITE",coverBig:"MAHMUD DIGITAL STUDIO",title:"Mahmud Digital Studio",bd:"৳14,900",usd:"$149",descKey:"g4Desc",url:"https://mahmud-digital-studio.blogspot.com/",catLabel:{en:"Business Website",bn:"বিজনেস ওয়েবসাইট"},delivery:{en:"5-7 Days",bn:"৫–৭ দিন"},pkg:"starter"},
+ {id:"winter",cat:"ecommerce",cover:"cover-winter",coverSmall:"WINTER MARKET",coverBig:"WINTER MART",title:"Winter Mart",bd:"৳29,900",usd:"$299",descKey:"g5Desc",url:"https://shiterbajar.blogspot.com/?m=0#/",catLabel:{en:"E-Commerce",bn:"ই-কমার্স"},delivery:{en:"10-14 Days",bn:"১০–১৪ দিন"},pkg:"popular"},
+ {id:"fashion",cat:"ecommerce",cover:"cover-fashion",coverSmall:"FASHION STORE",coverBig:"FASHION HOUSE K",title:"Fashion House K",bd:"৳29,900",usd:"$299",descKey:"g6Desc",url:"https://fashion-house-k.blogspot.com/#/",catLabel:{en:"E-Commerce",bn:"ই-কমার্স"},delivery:{en:"10-14 Days",bn:"১০–১৪ দিন"},pkg:"popular"},
+ {id:"test",cat:"website",cover:"cover-test",coverSmall:"TEST WEBSITE",coverBig:"TEST WEBSITE",title:"Test Website",bd:"৳14,900",usd:"$149",descKey:"g7Desc",url:"https://cekwyebsait.blogspot.com/?m=0#/",catLabel:{en:"Website / App",bn:"ওয়েবসাইট / অ্যাপ"},delivery:{en:"5-7 Days",bn:"৫–৭ দিন"},pkg:"starter"}
 ];
 var T={
 en:{brandSub:"Digital Studio",noticeText:"Special offer: try your website free before you buy — no advance payment.",noticeLink:"Start Free Trial \u2192",heroTitle:'Build Your Business <span class="accent-gold">Online</span>',heroDesc:"Website, mobile app, e-commerce and news portal — everything in one place.",heroCta1:"See Our Services",heroCta2:"Free Trial / Consultation",m4:"Support Service",liveExample:"Live Example",liveWebsite:"Visit Live Website \u2197",orderNow:"Order",whyHeading:'Why Choose <span class="accent-gold">Us</span>',why1T:"Custom Design",why1D:"Every project is built with a unique design.",why2T:"SEO Optimized",why2D:"Your site stays ahead in Google search.",why3T:"24/7 Support",why3D:"Help whenever you need it, day or night.",why4T:"Affordable Price",why4D:"Premium service at a fair, clear price.",faqHeading:'Common <span class="accent-gold">Questions</span>',faq1Q:"How long does a website take?",faq1A:"Usually 5\u201314 days, depending on the package and features.",faq2Q:"Can I try before paying?",faq2A:"Yes \u2014 take a 7, 14 or 30 day free trial with a live demo. No advance payment.",faq3Q:"How do I pay?",faq3A:"Bank transfer, mobile wallets, or international / direct settlement.",faq4Q:"How do I order?",faq4A:"Choose a package, give your name and WhatsApp number \u2014 you get an instant receipt.",tabWeb:"Website / App",navHome:"Home",navAbout:"About",navServices:"Services",navPricing:"Pricing",navTrial:"Free Trial",navGallery:"Gallery",navContact:"Contact",
@@ -909,6 +915,9 @@ g1Badge:"Featured Project",g1Desc:"Village community app — posts, friends, mes
 g2Desc:"Grocery and daily essentials shop with WhatsApp ordering.",
 g3Desc:"Fast online news portal with categories and live updates.",
 g4Badge:"Business Website",g4Desc:"Our own studio website — services, packages and ordering.",
+g5Desc:"Winter market e-commerce website.",
+g6Desc:"Fashion e-commerce website.",
+g7Desc:"A test website project.",
 quickPreview:"Quick Preview →",orderSimilar:"Order Similar",orderSystem:"Order System",
 procHeading:'How Ordering <span class="accent-gold">Works</span>',
 st1T:"Select and Submit",st1D:"Choose a package and share requirements.",st2T:"Scope and Deposit",st2D:"Confirm features, timeline, and booking.",st3T:"Build and Preview",st3D:"We develop with regular updates.",st4T:"Launch and Handover",st4D:"Testing, deployment, and handover.",
@@ -962,6 +971,9 @@ g1Badge:"ফিচার্ড প্রজেক্ট",g1Desc:"গ্রাম
 g2Desc:"WhatsApp অর্ডারসহ গ্রোসারি ও নিত্যপ্রয়োজনীয় পণ্যের দোকান।",
 g3Desc:"ক্যাটাগরি ও লাইভ আপডেটসহ দ্রুতগতির নিউজ পোর্টাল।",
 g4Badge:"বিজনেস ওয়েবসাইট",g4Desc:"আমাদের নিজের স্টুডিও ওয়েবসাইট — সার্ভিস, প্যাকেজ ও অর্ডার।",
+g5Desc:"শীতের বাজার ই-কমার্স ওয়েবসাইট।",
+g6Desc:"ফ্যাশন ই-কমার্স ওয়েবসাইট।",
+g7Desc:"পরীক্ষামূলক ওয়েবসাইট।",
 quickPreview:"কুইক প্রিভিউ →",orderSimilar:"একই রকম অর্ডার",orderSystem:"সিস্টেম অর্ডার",
 procHeading:'অর্ডার করার <span class="accent-gold">নিয়ম</span>',
 st1T:"প্যাকেজ নির্বাচন ও সাবমিট",st1D:"প্যাকেজ বেছে নিয়ে প্রয়োজনীয় তথ্য দিন।",st2T:"স্কোপ ও বুকিং",st2D:"ফিচার, সময় ও বুকিং নিশ্চিত করুন।",st3T:"তৈরি ও প্রিভিউ",st3D:"নিয়মিত আপডেটসহ কাজ সম্পন্ন হয়।",st4T:"লঞ্চ ও হ্যান্ডওভার",st4D:"টেস্টিং, ডিপ্লয়মেন্ট ও হ্যান্ডওভার।",
